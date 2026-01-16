@@ -6,6 +6,10 @@ public class Solution
         74. Search a 2D Matrix
 
         Approach:
+            1. Perform a binary search on the rows. Use the first and last 
+            element of each row to identify the row where the target could exist
+
+            2. Once the candidate row is found, perform a standard binary search on that row.
 
         Time Complexity:
             * O(log(m) + log(n))
